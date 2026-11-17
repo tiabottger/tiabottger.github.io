@@ -3,6 +3,10 @@
 The Department of Ecology version reports lower DO than the PNNL version of Salish Sea Model, following the same spatial trend. 
 <img width="1000" src="https://github.com/user-attachments/assets/572b7c11-b0b4-44ea-96c6-490ba80357e6" />
 
+Because Ecology's version has lower DO, it exhibits more hypoxic days, more closely resembling Khangaonkar et al. 2018.
+<img width="1000" src="https://github.com/user-attachments/assets/9074c92a-e36a-4cb0-8673-a5c82ea26d6e" />
+
+
 
 The timing of hypoxic area in the Department of Ecology version more closely resembles what we expect based on the other models. It looks like there is an event which flushes out Hood canal around the beginning of November, so I would be curious to look at wind data around this time.    
 
