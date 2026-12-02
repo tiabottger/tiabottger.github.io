@@ -24,13 +24,19 @@ My concern was that the version using the bottom cell DO values could result in 
 
 <img width="1000" src="https://github.com/user-attachments/assets/250c2e07-4deb-4af1-b769-eda4ccc4ab3d" />
 
-Because SalishSeaCast has a z grid with greater vertical resolution, the bathymetry is able to be less "smoothed" and is much steeper, having the deepest depths while the shores are more shallow. Salish Sea Model is much smoother. 
+**Add real bathymetry to this plot**
 
-We can imagine bathymetry being important to DO because of the dynamical differences it creates, as well as how it effects the calculation involved for what constitutes bottom DO. We could imagine overlaying the same DO concentration into different bathymetries and ending up with different bottom hypoxia concentrations. It could be useful to do hypsometric calculations, looking at volume and wetted area at each depth for the different bathymetries and comparing how they are different. 
+Because SalishSeaCast has a z grid with greater vertical resolution, the bathymetry is able to be less "smoothed" and is much steeper, having the deepest depths while the shores are more shallow. Salish Sea Model is much smoother. Not having the constraint of sigma coordinates, SalishSeaCast bathymetry may be the closest to reality. 
+
+We can imagine bathymetry being important to DO because of the dynamical differences it creates, as well as how it effects the calculation involved for what constitutes bottom DO. We could imagine overlaying the same DO concentration into different bathymetries and ending up with different bottom hypoxia concentrations. For the same volume of water, different bathymetries could result in different hypoxic areas. It could be useful to do hypsometric calculations, looking at volume and wetted area at each depth for the different bathymetries and comparing how they are different. We could use the total available area given each model bathymetry to normalize the hypoxic area, and present it as hypoxic area given available area. We could also think about doing something like a bottom water prism or volume flux (related to TEF). I also want to plot a distribution of depths, potentially by subbasin, for each model.
+
+Bathymetry also impacts the effect of things like settling speed and net respiration. Deeper depths further from the surface will have more net respiration, consuming more oxygen. Salish Sea Model, being shallower, may have less remineralization in the water column as things sink out more quickly, and the bed dynamics may therefore be more impactful.
+
+I want to look at the error in bathymetry relative to the NOAA bathymetry surveys and see whether there is a similar pattern in DO error spatially. 
 
 ### Comparison between bottom 14.6% layer thicknesses
 
-We expect the thickness of the bottom 14.6% layer to follow the same pattern as bathymetry, and so the areas in the models having the greatest bathymetry difference also having the potential to have bigger DO differences. 
+We expect the thickness of the bottom 14.6% layer to follow the same pattern as bathymetry, and so the areas in the models having the greatest bathymetry difference also having the potential to have bigger DO differences. One thing to test could be whether the differences in DO scale with bathymetry differences. 
 
 <img width="500" src="https://github.com/user-attachments/assets/c567a3e0-1e52-4a37-9919-b068badaae7b" />
 
