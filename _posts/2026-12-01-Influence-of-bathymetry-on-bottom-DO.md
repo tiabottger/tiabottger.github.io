@@ -39,7 +39,8 @@ I want to look at the error in bathymetry relative to the NOAA bathymetry survey
 
 We expect the thickness of the bottom 14.6% layer to follow the same pattern as bathymetry, and so the areas in the models having the greatest bathymetry difference also having the potential to have bigger DO differences. One thing to test could be whether the differences in DO scale with bathymetry differences. 
 
-<img width="500" src="https://github.com/user-attachments/assets/c567a3e0-1e52-4a37-9919-b068badaae7b" />
+<img width="1000" src="https://github.com/user-attachments/assets/9af7eb5b-c9c3-42b9-8cbe-bf0eb2971e7d" />
+
 
 
 
