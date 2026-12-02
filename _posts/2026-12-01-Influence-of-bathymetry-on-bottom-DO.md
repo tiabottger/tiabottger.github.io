@@ -24,9 +24,6 @@ My concern was that the version using the bottom cell DO values could result in 
 
 <img width="1000" src="https://github.com/user-attachments/assets/551d7efa-4462-45b8-953c-e848f2039f37" />
 
-
-**Add real bathymetry to this plot**
-
 Because SalishSeaCast has a z grid with greater vertical resolution, the bathymetry is able to be less "smoothed" and is much steeper, having the deepest depths while the shores are more shallow. Salish Sea Model is much smoother. Not having the constraint of sigma coordinates, SalishSeaCast bathymetry may be the closest to reality. 
 
 We can imagine bathymetry being important to DO because of the dynamical differences it creates, as well as how it effects the calculation involved for what constitutes bottom DO. We could imagine overlaying the same DO concentration into different bathymetries and ending up with different bottom hypoxia concentrations. For the same volume of water, different bathymetries could result in different hypoxic areas. It could be useful to do hypsometric calculations, looking at volume and wetted area at each depth for the different bathymetries and comparing how they are different. We could use the total available area given each model bathymetry to normalize the hypoxic area, and present it as hypoxic area given available area. We could also think about doing something like a bottom water prism or volume flux (related to TEF). I also want to plot a distribution of depths, potentially by subbasin, for each model.
