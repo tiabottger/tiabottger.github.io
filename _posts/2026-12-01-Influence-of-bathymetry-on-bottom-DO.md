@@ -35,9 +35,13 @@ Bathymetry also impacts the effect of things like settling speed and net respira
 
 I want to look at the error in bathymetry relative to the NOAA bathymetry surveys and see whether there is a similar pattern in DO error spatially. 
 
-### Comparison between bottom 14.6% layer thicknesses
+### Can we detect bathymetry differences in bottom DO differences?
 
 We expect the thickness of the bottom 14.6% layer to follow the same pattern as bathymetry, and so the areas in the models having the greatest bathymetry difference also having the potential to have bigger DO differences. One thing to test could be whether the differences in DO scale with bathymetry differences. 
+
+Looking at LiveOcean - SSC bottom layer DO, we do see a ringed effect similar to the bathymetry difference plot in Main Basin. The bluer colors in deeper Main Basin suggest that LiveOcean has lower DO here. SalishSeaCast has deeper depths here, meaning the bottom layer could be thicker and be diluting DO resulting in LiveOcean having the more concentrated, lower DO.
+
+Bathymetry effects are harder to identify in LiveOcean - SSM, where LiveOcean overall predicts lower DO than Salish Sea Model. Interestingly, really shallow areas seem to be handled differently in the models, with LiveOcean potentially having more mixing resulting in higher DO than SSM in these areas.
 
 <img width="1000" src="https://github.com/user-attachments/assets/9af7eb5b-c9c3-42b9-8cbe-bf0eb2971e7d" />
 
