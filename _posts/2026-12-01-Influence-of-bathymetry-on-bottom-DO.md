@@ -32,7 +32,8 @@ We can imagine bathymetry being important to DO because of the dynamical differe
 
 We expect the thickness of the bottom 14.6% layer to follow the same pattern as bathymetry, and so the areas in the models having the greatest bathymetry difference also having the potential to have bigger DO differences. 
 
-<img width="1000" src="https://github.com/user-attachments/assets/2b0f0be1-ffed-418b-a7bb-0eb223f6f127" />
+<img width="500" src="https://github.com/user-attachments/assets/c567a3e0-1e52-4a37-9919-b068badaae7b" />
+
 
 
 
