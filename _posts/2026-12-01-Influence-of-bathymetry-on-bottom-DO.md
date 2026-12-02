@@ -22,7 +22,8 @@ My concern was that the version using the bottom cell DO values could result in 
 
 <img width="1000" src="https://github.com/user-attachments/assets/3e97de25-3c66-4748-af4d-7499dc2cf51d" />
 
-<img width="1000" src="https://github.com/user-attachments/assets/250c2e07-4deb-4af1-b769-eda4ccc4ab3d" />
+<img width="1000" src="https://github.com/user-attachments/assets/551d7efa-4462-45b8-953c-e848f2039f37" />
+
 
 **Add real bathymetry to this plot**
 
